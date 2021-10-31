@@ -1,1 +1,1 @@
-Welcome to the mc-server wiki!
+https://docs.srnyx.xyz/
